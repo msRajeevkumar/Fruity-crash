@@ -1,0 +1,6 @@
+{
+  "name": "Fruity Crash",
+  "description": "A juicy match-3 fruit candy puzzle game with special boosters, multiple levels, daily rewards, lives, coins, sound effects, music, and cloud progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
